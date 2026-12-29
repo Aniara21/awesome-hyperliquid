@@ -164,6 +164,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [RektCheck](https://roastmytrade.com/whales) - Read-only Hyperliquid wallet directory and auditor for PnL curves, fee drag, and position alerts.
 - [SleuthXBT](https://sleuthxbt.com/tools/hyperliquid-whale-tracker) - Open positions, leverage and liquidation distance for any Hyperliquid address, in plain English.
 - [Squelch](https://squelchalerts.com/hyperliquid) - Telegram alerts for Hyperliquid liquidation distance, funding and large trades, plus a free liquidation price checker.
+- [Svel](https://svel.ratingplay.cc) - Read-only Hyperliquid copy-cost workbench and Cielo watchlist CSV importer.
 - [Trade Copilot](https://tradecopilot.app/hyperliquid-discipline-report) - Free report on any public Hyperliquid address: revenge trading, sizing after losses, overtrading and fees.
 - [TrueHold](https://www.truehold.xyz/track/hyperliquid) - Portfolio tracker reading Hyperliquid positions, PnL and funding by address, alongside other wallets and exchanges.
 
